@@ -1980,5 +1980,35 @@
                 "key": "D"
             }
         ]
+    },
+
+    {
+        "title": "Broken Vessels (Amazing Grace)",
+        "artist": "Hillsong Worship",
+        "key": "G",
+        "sections": [
+            {
+                "name": "Intro",
+                "progression": "1 | 6m | 1 | 6m"
+            },
+            {
+                "name": "Verse",
+                "progression": "1 | 6m | 1 | 6m\n1 | 6m | 5 | 6m - 5"
+            },
+            {
+                "name": "Pre-Chorus",
+                "progression": "4 | 5 | 6m | 4 x2"
+            },
+            {
+                "name": "Chorus Instrumental Bridge",
+                "progression": "1 | 5 | 6m | 4"
+            }
+        ],
+        "singerKeys": [
+            {
+                "name": "Original Key",
+                "key": "G"
+            }
+        ]
     }
 ]
