@@ -719,33 +719,33 @@
     {
         "title": "Nararapat",
         "artist": "Spring Worship",
-        "key": "F#",
+        "key": "C#",
         "sections": [
             {
                 "name": "Intro",
-                "progression": "1 | 5/7 | 6m7 | 5"
+                "progression": "4 | 1/3 | 2m7 | 1"
             },
             {
                 "name": "Verse",
-                "progression": "5 - 6m | 5/7\n1 | 5/7\n1 - 2/1 | 5/7 - 3m\n6m7 - 2 | 5"
+                "progression": "1 - 2m | 1/3\n4 | 1/3\n4 - 5/4 | 1/3 - 6m\n2m7 - 5 | 1"
             },
             {
                 "name": "Chorus",
-                "progression": "1 | 5/7 | 6m7 | 5 - 57/4\n1 | 5/7 | 6m - 2 | 5"
+                "progression": "4 | 1/3 | 2m | 1 - 17/♭7\n4 | 1/3 | 2m - 5 | 1"
             },
             {
                 "name": "Instrumental",
-                "progression": "1 | 5/7 | 6m | 5"
+                "progression": "4 | 1/3 | 2m | 1"
             },
             {
                 "name": "Bridge",
-                "progression": "1 | 5/7 | 6m | 5\n1 | 5/7 | 6m | 2\n1 | 5/7 | 6m | 5\n1 | 5/7 | 6m | 2 (+ whole step for change key)"
+                "progression": "4 | 1/3 | 2m | 1\n4 | 1/3 | 2m | 5\n4 | 1/3 | 2m | 1\n4 | 1/3 | 2m | 5 (+ whole step for change key)"
             }
         ],
         "singerKeys": [
             {
                 "name": "Original Key",
-                "key": "F#"
+                "key": "C#"
             }
         ]
     },
