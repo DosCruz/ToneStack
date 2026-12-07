@@ -1989,11 +1989,11 @@
         "sections": [
             {
                 "name": "Intro",
-                "progression": "1 | 6m | 1 | 6m"
+                "progression": "6m | 1 | 6m | 1"
             },
             {
                 "name": "Verse",
-                "progression": "1 | 6m | 1 | 6m\n1 | 6m | 5 | 6m - 5"
+                "progression": "6m | 1 | 6m | 1\n6m | 1 | 5 | 6m - 5"
             },
             {
                 "name": "Pre-Chorus",
